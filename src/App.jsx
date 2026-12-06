@@ -48,7 +48,7 @@ const [menuOpen, setMenuOpen] = useState(false);
   onClick={() => setMenuOpen(false)}
   >
   <img
-    src="/branding/logo-light.svg"
+    src={`${import.meta.env.BASE_URL}branding/logo-light.svg`}
     alt="AD.WEB STUDIO"
     className="brand-logo"
   />

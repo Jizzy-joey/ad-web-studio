@@ -11,7 +11,7 @@ function Footer() {
         <div className="footer-brand">
         <a href="#home" className="footer-logo">
             <img
-            src="/branding/logo-light.svg"
+            src={`${import.meta.env.BASE_URL}branding/logo-light.svg`}
             alt="AD.WEB STUDIO"
             className="footer-brand-logo"/>
         </a>
