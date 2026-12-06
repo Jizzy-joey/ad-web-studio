@@ -1,0 +1,121 @@
+
+.footer-section {
+  background-color: #080808;
+  color: #ffffff;
+  padding: 75px 8% 20px;
+  border-top: 1px solid #252525;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+/* Brand */
+.footer-logo {
+  display: inline-flex;
+  flex-direction: column;
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1;
+  margin-bottom: 22px;
+}
+
+.footer-logo span {
+  color: #D4AF72;
+}
+
+.footer-logo small {
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-top: 6px;
+  color: #D4AF72;
+}
+
+.footer-brand p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 300px;
+}
+
+/* Footer Headings */
+.footer-links h3,
+.footer-contact h3 {
+  color: #D4AF72;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+/* Footer Links */
+.footer-links a,
+.footer-contact a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #D4AF72;
+  transform: translateX(4px);
+}
+
+/* Contact */
+.footer-contact p {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Bottom Footer */
+.footer-bottom {
+  max-width: 1200px;
+  margin: auto;
+  padding-top: 25px;
+  border-top: 1px solid #252525;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-bottom p {
+  color: #777;
+  font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer-section {
+    padding: 55px 6% 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    align-items: flex-start;
+  }
+}
