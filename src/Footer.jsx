@@ -9,10 +9,13 @@ function Footer() {
 
         {/* Brand */}
         <div className="footer-brand">
-          <a href="#home" className="footer-logo">
-            AD<span>.</span>WEB
-            <small>STUDIO</small>
-          </a>
+        <a href="#home" className="footer-logo">
+            <img
+            src="/branding/logo-light.svg"
+            alt="AD.WEB STUDIO"
+            className="footer-brand-logo"/>
+        </a>
+
 
           <p>
             We create modern, responsive and professional

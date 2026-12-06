@@ -42,11 +42,17 @@ const [menuOpen, setMenuOpen] = useState(false);
       {/* Navigation */}
       
 <nav className="navbar">
-  <a href="#home" className="brand" onClick={() => setMenuOpen(false)}>
-    AD<span>.</span>WEB
-    <small>STUDIO</small>
+  <a
+  href="#home"
+  className="brand"
+  onClick={() => setMenuOpen(false)}
+  >
+  <img
+    src="/branding/logo-light.svg"
+    alt="AD.WEB STUDIO"
+    className="brand-logo"
+  />
   </a>
-
   <div className={`nav-links ${menuOpen ? "active" : ""}`}>
     <a href="#home" onClick={() => setMenuOpen(false)}>Home</a>
     <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
